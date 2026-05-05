@@ -1,0 +1,16 @@
+Това е моят Spring Boot проект с Maven, в който направих CRUD интерфейс за обект `Student`.
+
+1) настройка на Maven 
+В pom.xml използвах spring-boot-starter-parent, за да наследя стандартната конфигурация. Зададох Java версия и добавих зависимости за web, validation и тестове. Добавих maven-surefire-plugin за изпълнение на тестовете. За linter използвах Checkstyle, който се пуска автоматично във фаза validate (преди build). За test coverage използвах JaCoCo, който генерира отчет при mvn verify
+
+2) Как е написан кодът 
+Приложението стартира от SpringcrudApplication с @SpringBootApplication. CRUD логиката е в StudentController и включва GET, POST, PUT и DELETE. Бизнес логиката е отделена в StudentService. Данните се пазят в in-memory repository, без външна база. Валидацията е в класа Student с анотации като @NotBlank, @Email и @Min. Грешките се обработват в GlobalExceptionHandler.
+
+3) unit tests
+Написах тестове за service слоя с Mockito и за controller-а с MockMvc. Има и тест за стартиране на приложението. Тестовете се пускат автоматично при mvn verify, заедно с coverage отчета.
+
+4) Test Coverage 
+Постигнатият coverage е 96.42%. Отчетът се намира в target/site/jacoco/index.html.
+
+5) linter
+Използвах Checkstyle с правила в checkstyle.xml. Пуска се автоматично преди build. Имах проблем с неизползван import, който премахнах и след това проверката мина успешно.

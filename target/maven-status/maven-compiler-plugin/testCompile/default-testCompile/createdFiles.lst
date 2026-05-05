@@ -1,0 +1,7 @@
+com\example\springcrud\exception\StudentNotFoundExceptionTest.class
+com\example\springcrud\model\StudentTest.class
+com\example\springcrud\repository\InMemoryStudentRepositoryTest.class
+com\example\springcrud\controller\StudentControllerTest.class
+com\example\springcrud\SpringcrudApplicationTests.class
+com\example\springcrud\service\StudentServiceTest.class
+com\example\springcrud\config\GlobalExceptionHandlerTest.class

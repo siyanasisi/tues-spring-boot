@@ -1,0 +1,5 @@
+curl -X POST "http://localhost:8082/students" -H "Content-Type: application/json" -d "{\"name\":\"Ivan Ivanov\",\"email\":\"ivan@example.com\",\"course\":2}"
+curl -X GET "http://localhost:8082/students"
+curl -X GET "http://localhost:8082/students/1"
+curl -X PUT "http://localhost:8082/students/1" -H "Content-Type: application/json" -d "{\"name\":\"Ivan Petrov\",\"email\":\"ivan.petrov@example.com\",\"course\":3}"
+curl -X DELETE "http://localhost:8082/students/1"

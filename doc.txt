@@ -1,0 +1,13 @@
+От този проект научих как да свържа целия процес в Maven така, че с една команда да минават lint проверка, тестове и coverage.
+Научих също, че когато кодът е разделен на controller, service и repository, много по-лесно се чете и се тества.
+Най-трудно ми беше да оправя проблемите със съвместимостта при Java 25, защото първоначално тестовете не тръгваха и трябваше да пробвам няколко варианта.
+В следваща версия бих добавила истинска база данни, странициране при списъка и по-пълна API документация.
+Това, което все още не разбирам напълно, е как се определя най-подходящ праг за coverage 
+
+Пример за dependency injection (3.1):
+Файл: `src/main/java/com/example/springcrud/service/StudentService.java`
+Редове: 14-16
+Блок:
+public StudentService(StudentRepository studentRepository) {
+    this.studentRepository = studentRepository;
+}

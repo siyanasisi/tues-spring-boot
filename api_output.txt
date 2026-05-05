@@ -1,0 +1,13 @@
+POST /students
+Request:
+{
+    "email":  "ani@example.com",
+    "course":  2,
+    "name":  "Ani Petrova"
+}
+Response:
+{"id":1,"name":"Ani Petrova","email":"ani@example.com","course":2}
+
+GET /students
+Response:
+{"value":[{"id":1,"name":"Ani Petrova","email":"ani@example.com","course":2}],"Count":1}
